@@ -16,6 +16,9 @@
 
 <div class="container">
 
+
+
+
     <!-- Header -->
     <header class="header">
         <div>
@@ -57,6 +60,45 @@
         </div>
 
     </section>
+
+
+<!-- Romantic Proposal Section -->
+<section class="proposal">
+    <div class="proposal-content">
+        <h2>❤️ A Special Question For You, Sonuuu ❤️</h2>
+
+        <p class="proposal-message">
+            Sonuuu, would you like to be my lifetime partner?
+            I don't need a perfect love story; I just want every
+            chapter of my life to be with you. 💕
+        </p>
+
+        <div class="proposal-buttons">
+            <button class="yes-btn" onclick="showAnswer('yes')">
+                Yes! Forever Yours ❤️
+            </button>
+
+            <button class="no-btn" onclick="showAnswer('no')">
+                Not Available 🙈
+            </button>
+        </div>
+
+        <p id="proposal-answer"></p>
+    </div>
+</section>
+
+<script>
+function showAnswer(choice) {
+    const answer = document.getElementById("proposal-answer");
+
+    if (choice === "yes") {
+        answer.innerHTML = "Yayyy! ❤️ You just made my world beautiful! I promise to make every moment special. 💍😘";
+    } else {
+        answer.innerHTML = "I'll keep loving you and asking you again... because you're worth waiting for! 🥹❤️";
+    }
+}
+</script>
+
 
 
     <!-- Flash Messages -->

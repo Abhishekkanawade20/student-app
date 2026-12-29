@@ -371,3 +371,73 @@ body {
     border-radius: 12px;
     padding: 20px;
 }
+
+
+/* Romantic Proposal Section */
+.proposal {
+    background: linear-gradient(135deg, #ffe0ec, #ffc2d1);
+    padding: 35px 20px;
+    margin: 25px 0;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(255, 80, 130, 0.15);
+}
+
+.proposal-content h2 {
+    color: #c2185b;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.proposal-message {
+    color: #7b1742;
+    font-size: 18px;
+    line-height: 1.7;
+    max-width: 650px;
+    margin: 0 auto 25px;
+}
+
+.proposal-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.yes-btn, .no-btn {
+    padding: 13px 25px;
+    border: none;
+    border-radius: 30px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.yes-btn {
+    background: #e91e63;
+    color: white;
+}
+
+.yes-btn:hover {
+    background: #c2185b;
+    transform: scale(1.05);
+}
+
+.no-btn {
+    background: white;
+    color: #c2185b;
+    border: 1px solid #e91e63;
+}
+
+.no-btn:hover {
+    background: #fff0f5;
+    transform: scale(1.05);
+}
+
+#proposal-answer {
+    color: #c2185b;
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 22px;
+}
