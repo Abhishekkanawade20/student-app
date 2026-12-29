@@ -356,3 +356,12 @@ footer {
         padding: 18px;
     }
 }
+
+
+body {
+    background-image: url("/static/background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
