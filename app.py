@@ -5,7 +5,7 @@ app = Flask(__name__)
 
 # Temporary student records (no database)
 students = [
-    {"id": 1, "name": "Rahul Sharma", "course": "Computer Science"},
+    {"id": 1, "name": "Payal Ambre", "course": "Master of computer science "},
     {"id": 2, "name": "Amit Patil", "course": "Information Technology"},
     {"id": 3, "name": "Priya Shah", "course": "Electronics"}
 ]
